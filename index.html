@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nicole & Lashca | Save the Date</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nothing+You+Could+Do&family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #2f4e85;
+        --sky: #7fb7d8;
+        --ink: #23446f;
+        --blush: #f46ea4;
+        --sun: #f2c85a;
+        --sage: #98be8a;
+        --paper: #fffdf8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Montserrat", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at 15% 15%, #ffffff 0 35%, #f8fcff 60%, #f6fbf8 100%);
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 3rem 1rem 5rem;
+      }
+
+      .lights,
+      .lights-2 {
+        position: absolute;
+        width: 130%;
+        left: -15%;
+        pointer-events: none;
+      }
+
+      .lights {
+        top: -1rem;
+      }
+
+      .lights-2 {
+        top: 3rem;
+        opacity: 0.65;
+      }
+
+      .card {
+        position: relative;
+        width: min(920px, 95vw);
+        background: color-mix(in srgb, var(--paper), white 30%);
+        border: 2px solid color-mix(in srgb, var(--sky), white 25%);
+        border-radius: 28px;
+        box-shadow: 0 24px 50px rgb(47 78 133 / 14%);
+        padding: clamp(1.5rem, 3vw, 3rem);
+      }
+
+      .topline {
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--sky);
+        font-weight: 600;
+        margin: 0;
+      }
+
+      .save {
+        margin: 0.35rem 0;
+        font-family: "Nothing You Could Do", cursive;
+        color: var(--navy);
+        font-size: clamp(2.4rem, 5.5vw, 4.5rem);
+        line-height: 0.95;
+      }
+
+      .date {
+        margin: 0.35rem 0 1.5rem;
+        color: var(--sky);
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.2rem, 2.2vw, 1.8rem);
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+      }
+
+      .names {
+        font-family: "Nothing You Could Do", cursive;
+        color: var(--navy);
+        font-size: clamp(2.1rem, 4.6vw, 4rem);
+        line-height: 1.05;
+        margin: 0.4rem 0 0.7rem;
+      }
+
+      .venue {
+        margin: 0;
+        color: var(--sky);
+        text-transform: uppercase;
+        letter-spacing: 0.13em;
+        font-size: clamp(0.75rem, 1.4vw, 1.1rem);
+      }
+
+      .countdown-wrap {
+        margin-top: 2rem;
+        border-top: 2px dashed color-mix(in srgb, var(--sky), white 30%);
+        padding-top: 1.6rem;
+      }
+
+      .countdown-title {
+        margin: 0 0 1rem;
+        color: var(--navy);
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.2rem, 2.2vw, 1.7rem);
+      }
+
+      .countdown {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(74px, 1fr));
+        gap: 0.75rem;
+      }
+
+      .unit {
+        text-align: center;
+        border: 2px solid color-mix(in srgb, var(--sky), white 25%);
+        border-radius: 14px;
+        padding: 0.75rem 0.35rem;
+        background: linear-gradient(160deg, #fff, #f4fbff);
+      }
+
+      .value {
+        display: block;
+        font-size: clamp(1.55rem, 3.5vw, 2.4rem);
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .label {
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-size: 0.68rem;
+        color: var(--sky);
+      }
+
+      .doodles {
+        display: flex;
+        gap: 0.65rem;
+        align-items: center;
+        margin-top: 1.2rem;
+        color: var(--blush);
+        font-size: 1.4rem;
+      }
+
+      .doodles .sun {
+        color: var(--sun);
+      }
+
+      .doodles .leaf {
+        color: var(--sage);
+      }
+
+      @media (max-width: 620px) {
+        .countdown {
+          grid-template-columns: repeat(2, minmax(92px, 1fr));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="hero">
+      <svg class="lights" viewBox="0 0 1200 240" aria-hidden="true">
+        <path d="M0,35 C170,120 360,130 530,60 C720,-16 980,10 1200,88" fill="none" stroke="#7fb7d8" stroke-width="4" />
+        <g stroke="#7fb7d8" stroke-width="4" fill="none">
+          <path d="M90 58 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M200 87 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M310 102 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M420 93 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M530 63 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M640 42 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M760 35 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M880 43 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M1000 62 q8 20 0 40 q-8 -20 0 -40" />
+          <path d="M1110 83 q8 20 0 40 q-8 -20 0 -40" />
+        </g>
+      </svg>
+
+      <svg class="lights-2" viewBox="0 0 1200 240" aria-hidden="true">
+        <path d="M0,45 C170,130 340,128 540,70 C740,-2 990,15 1200,98" fill="none" stroke="#7fb7d8" stroke-width="3" />
+      </svg>
+
+      <section class="card" aria-label="Wedding save the date hero">
+        <p class="topline">for the wedding of</p>
+        <h1 class="save">Save the<br />date!</h1>
+        <p class="date">1 April 2026</p>
+
+        <p class="names">Nicole Carew &amp;<br />Lashca Pieterse</p>
+        <p class="venue">Tulbagh, Witzenberg Valley<br />Cape Town</p>
+
+        <div class="countdown-wrap">
+          <h2 class="countdown-title">Countdown to “I do”</h2>
+          <div class="countdown" id="countdown" role="timer" aria-live="polite">
+            <div class="unit"><span class="value" data-part="days">0</span><span class="label">Days</span></div>
+            <div class="unit"><span class="value" data-part="hours">0</span><span class="label">Hours</span></div>
+            <div class="unit"><span class="value" data-part="minutes">0</span><span class="label">Minutes</span></div>
+            <div class="unit"><span class="value" data-part="seconds">0</span><span class="label">Seconds</span></div>
+          </div>
+        </div>
+
+        <div class="doodles" aria-hidden="true"><span>✿</span><span class="sun">☼</span><span>●</span><span class="leaf">❧</span></div>
+      </section>
+    </main>
+
+    <script>
+      const weddingDate = new Date("2026-04-01T00:00:00");
+      const parts = {
+        days: document.querySelector('[data-part="days"]'),
+        hours: document.querySelector('[data-part="hours"]'),
+        minutes: document.querySelector('[data-part="minutes"]'),
+        seconds: document.querySelector('[data-part="seconds"]')
+      };
+
+      const updateCountdown = () => {
+        const now = new Date();
+        const delta = weddingDate - now;
+
+        if (delta <= 0) {
+          Object.values(parts).forEach((el) => {
+            el.textContent = "0";
+          });
+          return;
+        }
+
+        const days = Math.floor(delta / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((delta / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((delta / (1000 * 60)) % 60);
+        const seconds = Math.floor((delta / 1000) % 60);
+
+        parts.days.textContent = String(days);
+        parts.hours.textContent = String(hours).padStart(2, "0");
+        parts.minutes.textContent = String(minutes).padStart(2, "0");
+        parts.seconds.textContent = String(seconds).padStart(2, "0");
+      };
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    </script>
+  </body>
+</html>
